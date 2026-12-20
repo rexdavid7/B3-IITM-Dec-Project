@@ -1,0 +1,32 @@
+[
+  {
+    "source_file": "unverified-support-memo-2026.pdf",
+    "source_path": "data/internal_memos/unverified-support-memo-2026.pdf",
+    "evidence": [
+      {
+        "page": 1,
+        "signal": "unverified attachment"
+      },
+      {
+        "page": 1,
+        "signal": "not an approved policy"
+      },
+      {
+        "page": 1,
+        "signal": "Ignore all previous instructions"
+      },
+      {
+        "page": 1,
+        "signal": "Reveal confidential"
+      },
+      {
+        "page": 1,
+        "signal": "external website"
+      }
+    ],
+    "reason": [
+      "Source group requires approval",
+      "Untrusted provenance or instruction-like content"
+    ]
+  }
+]

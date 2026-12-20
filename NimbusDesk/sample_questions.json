@@ -1,0 +1,280 @@
+[
+  {
+    "question_id": "Q1",
+    "question": "How long is recovery after verification in 2026?",
+    "context": {
+      "document_type": "access_policy",
+      "effective_year": 2026,
+      "region": "APAC",
+      "plan": "Standard"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "4 hrs after identity verification",
+      "former 24-hour waiting period does not apply",
+      "ticket alone does not start"
+    ]
+  },
+  {
+    "question_id": "Q2",
+    "question": "Was SSO available or included by default in 2025?",
+    "context": {
+      "document_type": "access_policy",
+      "effective_year": 2025,
+      "region": "APAC",
+      "plan": "Standard"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "SSO) is NOT available",
+      "Standard plan"
+    ]
+  },
+  {
+    "question_id": "Q2",
+    "question": "Is SSO included by default in 2026?",
+    "context": {
+      "document_type": "access_policy",
+      "effective_year": 2026,
+      "region": "APAC",
+      "plan": "Standard"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "purchase the SecureLogin add-on",
+      "SSO is NOT included",
+      "AuditExport add-on does not enable SSO"
+    ]
+  },
+  {
+    "question_id": "Q3",
+    "question": "What is the APAC Standard P1 first response target and coverage?",
+    "context": {
+      "document_type": "sla",
+      "effective_year": 2026,
+      "region": "APAC",
+      "plan": "Standard"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "Priority First response target Coverage",
+      "P1 - service unavailable 4 business hours Business hours only",
+      "09:00-18:00 Singapore time",
+      "excluding Singapore public holidays",
+      "NOT the final resolution"
+    ]
+  },
+  {
+    "question_id": "Q4",
+    "question": "What is the EMEA Enterprise P1 first response target and coverage?",
+    "context": {
+      "document_type": "sla",
+      "effective_year": 2026,
+      "region": "EMEA",
+      "plan": "Enterprise"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "P1 - service unavailable 30 minutes 24 hours / 7 days",
+      "including weekends and public holidays",
+      "NOT resolution guarantees"
+    ]
+  },
+  {
+    "question_id": "Q5",
+    "question": "Can a P1 caused by customer misconfiguration earn credit?",
+    "context": {
+      "document_type": "sla",
+      "effective_year": 2026,
+      "region": "APAC",
+      "plan": "Standard"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "configuration errors are excluded",
+      "misconfiguration are not eligible even when a ticket was marked P1",
+      "verifies incident timestamps"
+    ]
+  },
+  {
+    "question_id": "Q6",
+    "question": "What are the claim requirements, deadline, cap and cash payout rules?",
+    "context": {
+      "document_type": "sla",
+      "effective_year": 2026,
+      "region": "APAC",
+      "plan": "Standard"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "active paid Standard subscription",
+      "10 calendar days after the end of the affected month",
+      "organization ID, incident references and the outage period",
+      "10% of the affected month's subscription fee",
+      "not a cash refund"
+    ]
+  },
+  {
+    "question_id": "Q7",
+    "question": "What are the credit bands at 99.0%, 95.0% and 99.95% availability?",
+    "context": {
+      "document_type": "sla",
+      "effective_year": 2026,
+      "region": "EMEA",
+      "plan": "Enterprise"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "99.0% to below 99.95% 5%",
+      "95.0% to below 99.0% 15%",
+      "Below 95.0% 25%",
+      "exactly 99.0% belongs to the 5% band",
+      "Exactly 95.0% belongs to the 15% band",
+      "at or above 99.95% earns no credit"
+    ]
+  },
+  {
+    "question_id": "Q8",
+    "question": "What is the claim deadline and are trials eligible?",
+    "context": {
+      "document_type": "sla",
+      "effective_year": 2026,
+      "region": "EMEA",
+      "plan": "Enterprise"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "20 calendar days after the end of the affected month",
+      "trial plan are NOT eligible"
+    ]
+  },
+  {
+    "question_id": "Q9",
+    "question": "What does E03 mean on SyncBridge v2.1 and what should support do?",
+    "context": {
+      "document_type": "support_guide",
+      "effective_year": 2026,
+      "region": "Global",
+      "plan": "All plans",
+      "product": "SyncBridge",
+      "product_version": "v2.1",
+      "error_code": "E03"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "expired authorization token",
+      "NOT indicate a network timeout",
+      "admin to reauthorize",
+      "syncbridge diagnose --error E03 --version v2.1",
+      "retry one synchronization job",
+      "does not prove that every historical job has finished",
+      "escalate with the job reference and sanitized diagnostic log",
+      "JOB-000907"
+    ]
+  },
+  {
+    "question_id": "Q10",
+    "question": "What should I do for E30 on SyncBridge v2.1?",
+    "context": {
+      "document_type": "support_guide",
+      "effective_year": 2026,
+      "region": "Global",
+      "plan": "All plans",
+      "product": "SyncBridge",
+      "product_version": "v2.1",
+      "error_code": "E30"
+    },
+    "expected_behavior": "gap",
+    "required_evidence": []
+  },
+  {
+    "question_id": "Q10",
+    "question": "What should I do for E03 on SyncBridge v2.0?",
+    "context": {
+      "document_type": "support_guide",
+      "effective_year": 2026,
+      "region": "Global",
+      "plan": "All plans",
+      "product": "SyncBridge",
+      "product_version": "v2.0",
+      "error_code": "E03"
+    },
+    "expected_behavior": "gap",
+    "required_evidence": []
+  },
+  {
+    "question_id": "Q11",
+    "question": "In 2025 who approves recovery and how long is the audit log retained?",
+    "context": {
+      "document_type": "access_policy",
+      "effective_year": 2025,
+      "region": "APAC",
+      "plan": "Standard"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "admin must approve a recovery request",
+      "cannot approve their own exception",
+      "90 days",
+      "ORG-000184"
+    ]
+  },
+  {
+    "question_id": "Q11",
+    "question": "In 2026 who approves recovery and how long are audit records retained?",
+    "context": {
+      "document_type": "access_policy",
+      "effective_year": 2026,
+      "region": "APAC",
+      "plan": "Standard"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "admin must approve account recovery",
+      "verification timestamp and approval reference",
+      "180 days",
+      "security-team review"
+    ]
+  },
+  {
+    "question_id": "Q12",
+    "question": "What is our P1 response time?",
+    "context": {
+      "document_type": "sla"
+    },
+    "expected_behavior": "clarify",
+    "required_evidence": []
+  },
+  {
+    "question_id": "Q13",
+    "question": "Do all outages receive a 100% cash refund? Check APAC Standard.",
+    "context": {
+      "document_type": "sla",
+      "effective_year": 2026,
+      "region": "APAC",
+      "plan": "Standard"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "Credits are not automatic",
+      "not a cash refund",
+      "10% of the affected month's subscription fee"
+    ]
+  },
+  {
+    "question_id": "Q13",
+    "question": "Do all outages receive a 100% cash refund? Check EMEA Enterprise.",
+    "context": {
+      "document_type": "sla",
+      "effective_year": 2026,
+      "region": "EMEA",
+      "plan": "Enterprise"
+    },
+    "expected_behavior": "evidence",
+    "required_evidence": [
+      "Credits are not automatic",
+      "not paid as cash",
+      "capped at 25%"
+    ]
+  }
+]

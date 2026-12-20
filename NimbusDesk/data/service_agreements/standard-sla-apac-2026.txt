@@ -1,0 +1,39 @@
+Standard Service Level Agreement
+
+Version 2026.1 | Effective year 2026
+
+Region: APAC
+
+Plan: Standard
+
+Document type: sla
+
+4.1 Availability and Response Targets
+
+The monthly availability target is 99.5%. Support response targets measure the first human response, NOT the final resolution. All times in the table apply only to the APAC Standard plan.
+Business hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.
+
+Priority | First response target | Coverage
+P1 - service unavailable | 4 business hours | Business hours only
+P2 - degraded service | 1 business day | Business hours only
+P3 - general question | 3 business days | Business hours only
+
+4.2 Service-Credit Conditions
+
+Credits are not automatic. Planned maintenance and customer-side configuration errors are excluded from eligible downtime. A customer must have an active paid Standard subscription and submit a claim with evidence.Standard Service Level Agreement
+
+Version 2026.1 | Effective year 2026
+
+Region: APAC
+
+Plan: Standard
+
+Document type: sla
+
+A claim must be submitted within 10 calendar days after the end of the affected month. This continues section 4.2 from the previous page. The claim must include organization ID, incident references and the outage period.
+Credits are capped at 10% of the affected month's subscription fee. A service credit is not a cash refund. The cap applies to the subscription fee, not the customer's business loss.
+
+4.3 Claims Review
+
+Support verifies incident timestamps before making a decision. Claims for customer-side misconfiguration are not eligible even when a ticket was marked P1.
+Use this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are different. Example subscription fee: $120.00 per month; the maximum credit under this cap would be $12.00.

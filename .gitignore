@@ -1,0 +1,14 @@
+# Local environments, credentials and cached cloud responses
+.venv/
+.env*
+.*.toml
+.*cache/
+**/secrets.toml
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Local course materials and export archives
+/proejct requirements/
+*.zip

@@ -1,0 +1,33 @@
+Account Access and Recovery Policy
+
+Version 2025.1 | Effective year 2025
+
+Region: APAC
+
+Plan: Standard
+
+Document type: access_policy
+
+2.1 Account Recovery
+
+Account recovery requests require a verified admin email and organization ID. Support CAN'T reset an account from an unverified personal email. Pls do not share passwords with support.
+The recovery waiting period is 24 hrs after identity verification, not from the time the ticket was opened. A pending identity check does not start the waiting period.
+
+2.2 Single Sign-On
+
+Single sign-on (SSO) is NOT available on the Standard plan under this 2025 policy. The Enterprise access policy applies to Enterprise customers. Buying a connector does not enable SSO.
+This archived policy applies to APAC Standard subscriptions during 2025 only. Use the 2026 policy for requests governed by the later version.Account Access and Recovery Policy
+
+Version 2025.1 | Effective year 2025
+
+Region: APAC
+
+Plan: Standard
+
+Document type: access_policy
+
+2.3 Approval and Audit
+
+An organization admin must approve a recovery request. A support agent cannot approve their own exception. Keep the request reference in the audit log for 90 days.
+Example organization ID: ORG-000184. This ID is fictional. Leading zeros must not be removed.
+The procedure applies to account recovery, not service-credit claims. A support reply does not mean the recovery request is approved.

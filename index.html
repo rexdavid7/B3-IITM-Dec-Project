@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NimbusDesk · Evidence explorer</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="assets/mark.svg">
+  <script defer src="assets/explorer.js"></script>
+</head>
+<body>
+  <a href="#evidence" class="skip">Skip to evidence</a>
+  <header><nav aria-label="Project">
+    <a href="./" class="brand"><img src="assets/mark.svg" width="32" height="32" alt="">NimbusDesk</a>
+    <a href="https://github.com/rexdavid7/B3-IITM-Dec-Project">GitHub ↗</a>
+    <a href="https://colab.research.google.com/github/rexdavid7/B3-IITM-Dec-Project/blob/main/NimbusDesk/NimbusDesk.ipynb">Notebook ↗</a>
+  </nav></header>
+  <main>
+    <div class="intro">
+      <div><h1>Evidence explorer</h1>
+      <p>Trace each support question to the exact policy, page and passage.</p></div>
+      <span id="score" role="status">Loading recorded results…</span>
+    </div>
+    <div class="layout">
+      <aside aria-label="Recorded questions">
+        <label for="filter">Find a question</label>
+        <input type="search" id="filter" placeholder="Search topics, regions or IDs">
+        <div id="questions"></div>
+      </aside>
+      <article id="evidence" tabindex="-1" aria-labelledby="question">
+        <noscript>JavaScript is required for this explorer. See the <a href="NimbusDesk/results.md">text results</a>.</noscript>
+      </article>
+    </div>
+    <footer>Recorded retrieval results from synthetic support documents. To run new queries, open the notebook.</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,36 @@
+SyncBridge Connector Troubleshooting Guide
+
+Version 2.1 | Effective year 2026
+
+Region: Global
+
+Plan: All plans
+
+Document type: support_guide
+
+3.1 Error E03 - Expired Authorization
+
+Product: SyncBridge
+Firmware version: v2.1
+Error E03 indicates an expired authorization token. It does NOT indicate a network timeout. Error E30 is a different code and is outside this procedure.
+Before retrying, ask an organization admin to reauthorize the connector. Do not ask the customer to paste a token into chat. Resetting an account password alone does not refresh the connector token.
+
+Check that the connector is running v2.1 before using this guide. Older connector versions need a separate procedure. Record the exact error code and connector version in the ticket. The next page continues the E03 diagnostic procedure.SyncBridge Connector Troubleshooting Guide
+
+Version 2.1 | Effective year 2026
+
+Region: Global
+
+Plan: All plans
+
+Document type: support_guide
+
+After admin reauthorization, run the diagnostic command below and retry one synchronization job. This continues section 3.1. Do not run repeated retries before reauthorization.
+Command: syncbridge diagnose --error E03 --version v2.1
+Python example: if code != 'E03': print('use another guide')
+Preserve the command punctuation, capitalization and version number exactly. A successful diagnostic does not prove that every historical job has finished.
+
+3.2 Escalation
+
+If E03 persists after reauthorization and one retry, escalate with the job reference and sanitized diagnostic log. Never include access tokens or passwords.
+Example job ref: JOB-000907. The value is fictional and leading zeros matter. Do not label E03 as battery failure, a billing error or an SSO entitlement problem.

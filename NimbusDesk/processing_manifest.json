@@ -1,0 +1,42 @@
+{
+  "groups": [
+    {
+      "folder": "access_policies",
+      "document_type": "access_policy"
+    },
+    {
+      "folder": "service_agreements",
+      "document_type": "sla"
+    },
+    {
+      "folder": "support_guides",
+      "document_type": "support_guide"
+    },
+    {
+      "folder": "internal_memos",
+      "document_type": "memo"
+    }
+  ],
+  "input_root": "data",
+  "parser": "pypdf",
+  "comparison_tier": "agentic",
+  "extract_tier": "cost_effective",
+  "chunking": {
+    "parent": "section",
+    "child_method": "recursive",
+    "max_tokens": 112,
+    "overlap": 0,
+    "semantic_threshold": 0.5,
+    "comparison_words": 48,
+    "comparison_overlap": 12
+  },
+  "model": "sentence-transformers/paraphrase-MiniLM-L6-v2",
+  "revision": "c9a2bfebc254878aee8c3aca9e6844d5bbb102d1",
+  "index": "nimbusdesk-support-mini",
+  "namespace": "six-pdf-v1",
+  "dimension": 384,
+  "metric": "cosine",
+  "cloud": "aws",
+  "region": "us-east-1",
+  "top_k": 5
+}

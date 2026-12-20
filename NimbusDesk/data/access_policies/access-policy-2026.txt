@@ -1,0 +1,34 @@
+Account Access and Recovery Policy
+
+Version 2026.2 | Effective year 2026
+
+Region: APAC
+
+Plan: Standard
+
+Document type: access_policy
+
+2.1 Account Recovery
+
+Support CAN'T reset an account from an unverified email. Verify the organization admin first.
+The recovery waiting period is 4 hrs after identity verification. The former 24-hour waiting period does not apply under this version. Submitting a ticket alone does not start the waiting period.
+A customer who has not completed verification is not eligible for a reset, even if their subscription payment is up to date.
+
+2.2 Single Sign-On
+
+Standard customers may purchase the SecureLogin add-on to enable SSO. SSO is NOT included in the base Standard subscription. Buying the AuditExport add-on does not enable SSO.
+This version applies to APAC Standard subscriptions during 2026. It supersedes version 2025.1 for requests governed by the 2026 policy.Account Access and Recovery Policy
+
+Version 2026.2 | Effective year 2026
+
+Region: APAC
+
+Plan: Standard
+
+Document type: access_policy
+
+2.3 Approval and Audit
+
+An organization admin must approve account recovery. Support must record the verification timestamp and approval reference. Audit records are retained for 180 days.
+Example organization ID: ORG-000184. Preserve the exact value. Do not send passwords, recovery tokens or private keys in the support ticket.
+Exceptions require a security-team review; an agent must not promise a bypass. Recovery rules are separate from service-credit eligibility.

@@ -1,0 +1,1458 @@
+{
+  "mode": "Pinecone",
+  "baseline": {
+    "status": "evidence",
+    "reason": "",
+    "filters": {},
+    "hits": [
+      {
+        "chunk_id": "enterprise-sla-emea-2026-s4.1-p1-c1",
+        "score": 0.51992,
+        "source_file": "enterprise-sla-emea-2026.pdf",
+        "document_version": "2026.3",
+        "page": 1,
+        "page_end": 1,
+        "parent_id": "enterprise-sla-emea-2026-s4.1",
+        "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The\nEMEA Enterprise response clock runs continuously, including weekends and public holidays.\nPriority First response target Coverage\nP1 - service unavailable 30 minutes 24 hours / 7 days\nP2 - degraded service 2 hours 24 hours / 7 days\nP3 - general question 1 business day Business hours"
+      },
+      {
+        "chunk_id": "standard-sla-apac-2026-s4.1-p1-c1",
+        "score": 0.45866,
+        "source_file": "standard-sla-apac-2026.pdf",
+        "document_version": "2026.1",
+        "page": 1,
+        "page_end": 1,
+        "parent_id": "standard-sla-apac-2026-s4.1",
+        "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.5%. Support response targets measure the first human response, NOT\nthe final resolution. All times in the table apply only to the APAC Standard plan.\nBusiness hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.\nPriority First response target Coverage\nP1 - service unavailable 4 business hours Business hours only\nP2 - degraded service 1 business day Business hours only\nP3 - general question 3 business days Business hours only"
+      },
+      {
+        "chunk_id": "standard-sla-apac-2026-s4.3-p2-c1",
+        "score": 0.26201,
+        "source_file": "standard-sla-apac-2026.pdf",
+        "document_version": "2026.1",
+        "page": 2,
+        "page_end": 2,
+        "parent_id": "standard-sla-apac-2026-s4.3",
+        "original_text": "4.3 Claims Review\nSupport verifies incident timestamps before making a decision. Claims for customer-side misconfiguration\nare not eligible even when a ticket was marked P1.\nUse this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are\ndifferent. Example subscription fee: $120.00 per month; the maximum credit under this cap would be\n$12.00."
+      }
+    ],
+    "parents": [
+      {
+        "parent_id": "enterprise-sla-emea-2026-s4.1",
+        "section": "4.1 Availability and Response Targets",
+        "source_file": "enterprise-sla-emea-2026.pdf",
+        "page": 1,
+        "page_end": 1,
+        "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The\nEMEA Enterprise response clock runs continuously, including weekends and public holidays.\nPriority First response target Coverage\nP1 - service unavailable 30 minutes 24 hours / 7 days\nP2 - degraded service 2 hours 24 hours / 7 days\nP3 - general question 1 business day Business hours"
+      },
+      {
+        "parent_id": "standard-sla-apac-2026-s4.1",
+        "section": "4.1 Availability and Response Targets",
+        "source_file": "standard-sla-apac-2026.pdf",
+        "page": 1,
+        "page_end": 1,
+        "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.5%. Support response targets measure the first human response, NOT\nthe final resolution. All times in the table apply only to the APAC Standard plan.\nBusiness hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.\nPriority First response target Coverage\nP1 - service unavailable 4 business hours Business hours only\nP2 - degraded service 1 business day Business hours only\nP3 - general question 3 business days Business hours only"
+      },
+      {
+        "parent_id": "standard-sla-apac-2026-s4.3",
+        "section": "4.3 Claims Review",
+        "source_file": "standard-sla-apac-2026.pdf",
+        "page": 2,
+        "page_end": 2,
+        "original_text": "4.3 Claims Review\nSupport verifies incident timestamps before making a decision. Claims for customer-side misconfiguration\nare not eligible even when a ticket was marked P1.\nUse this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are\ndifferent. Example subscription fee: $120.00 per month; the maximum credit under this cap would be\n$12.00."
+      }
+    ]
+  },
+  "results": [
+    {
+      "question_id": "Q1",
+      "question": "How long is recovery after verification in 2026?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "3/3 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "access_policy"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "APAC"
+        },
+        "plan": {
+          "$eq": "Standard"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "access-policy-2026-s2.1-p1-c1",
+          "score": 0.56598,
+          "source_file": "access-policy-2026.pdf",
+          "document_version": "2026.2",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "access-policy-2026-s2.1",
+          "original_text": "2.1 Account Recovery\nSupport CAN'T reset an account from an unverified email. Verify the organization admin first.\nThe recovery waiting period is 4 hrs after identity verification. The former 24-hour waiting period does not\napply under this version. Submitting a ticket alone does not start the waiting period.\nA customer who has not completed verification is not eligible for a reset, even if their subscription payment\nis up to date."
+        },
+        {
+          "chunk_id": "access-policy-2026-s2.3-p2-c1",
+          "score": 0.54611,
+          "source_file": "access-policy-2026.pdf",
+          "document_version": "2026.2",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "access-policy-2026-s2.3",
+          "original_text": "2.3 Approval and Audit\nAn organization admin must approve account recovery. Support must record the verification timestamp\nand approval reference. Audit records are retained for 180 days.\nExample organization ID: ORG-000184. Preserve the exact value. Do not send passwords, recovery\ntokens or private keys in the support ticket.\nExceptions require a security-team review; an agent must not promise a bypass. Recovery rules are\nseparate from service-credit eligibility."
+        },
+        {
+          "chunk_id": "access-policy-2026-s2.2-p1-c1",
+          "score": 0.16426,
+          "source_file": "access-policy-2026.pdf",
+          "document_version": "2026.2",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "access-policy-2026-s2.2",
+          "original_text": "2.2 Single Sign-On\nStandard customers may purchase the SecureLogin add-on to enable SSO. SSO is NOT included in the\nbase Standard subscription. Buying the AuditExport add-on does not enable SSO.\nThis version applies to APAC Standard subscriptions during 2026. It supersedes version 2025.1 for\nrequests governed by the 2026 policy."
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "access-policy-2026-s2.1",
+          "section": "2.1 Account Recovery",
+          "source_file": "access-policy-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "2.1 Account Recovery\nSupport CAN'T reset an account from an unverified email. Verify the organization admin first.\nThe recovery waiting period is 4 hrs after identity verification. The former 24-hour waiting period does not\napply under this version. Submitting a ticket alone does not start the waiting period.\nA customer who has not completed verification is not eligible for a reset, even if their subscription payment\nis up to date."
+        },
+        {
+          "parent_id": "access-policy-2026-s2.3",
+          "section": "2.3 Approval and Audit",
+          "source_file": "access-policy-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "2.3 Approval and Audit\nAn organization admin must approve account recovery. Support must record the verification timestamp\nand approval reference. Audit records are retained for 180 days.\nExample organization ID: ORG-000184. Preserve the exact value. Do not send passwords, recovery\ntokens or private keys in the support ticket.\nExceptions require a security-team review; an agent must not promise a bypass. Recovery rules are\nseparate from service-credit eligibility."
+        },
+        {
+          "parent_id": "access-policy-2026-s2.2",
+          "section": "2.2 Single Sign-On",
+          "source_file": "access-policy-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "2.2 Single Sign-On\nStandard customers may purchase the SecureLogin add-on to enable SSO. SSO is NOT included in the\nbase Standard subscription. Buying the AuditExport add-on does not enable SSO.\nThis version applies to APAC Standard subscriptions during 2026. It supersedes version 2025.1 for\nrequests governed by the 2026 policy."
+        }
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "question": "Was SSO available or included by default in 2025?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "2/2 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "access_policy"
+        },
+        "effective_year": {
+          "$eq": 2025
+        },
+        "region": {
+          "$eq": "APAC"
+        },
+        "plan": {
+          "$eq": "Standard"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "access-policy-2025-s2.2-p1-c1",
+          "score": 0.66151,
+          "source_file": "access-policy-2025.pdf",
+          "document_version": "2025.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "access-policy-2025-s2.2",
+          "original_text": "2.2 Single Sign-On\nSingle sign-on (SSO) is NOT available on the Standard plan under this 2025 policy. The Enterprise access\npolicy applies to Enterprise customers. Buying a connector does not enable SSO.\nThis archived policy applies to APAC Standard subscriptions during 2025 only. Use the 2026 policy for\nrequests governed by the later version."
+        },
+        {
+          "chunk_id": "access-policy-2025-s2.3-p2-c1",
+          "score": 0.23023,
+          "source_file": "access-policy-2025.pdf",
+          "document_version": "2025.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "access-policy-2025-s2.3",
+          "original_text": "2.3 Approval and Audit\nAn organization admin must approve a recovery request. A support agent cannot approve their own\nexception. Keep the request reference in the audit log for 90 days.\nExample organization ID: ORG-000184. This ID is fictional. Leading zeros must not be removed.\nThe procedure applies to account recovery, not service-credit claims. A support reply does not mean the\nrecovery request is approved."
+        },
+        {
+          "chunk_id": "access-policy-2025-s2.1-p1-c1",
+          "score": 0.16263,
+          "source_file": "access-policy-2025.pdf",
+          "document_version": "2025.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "access-policy-2025-s2.1",
+          "original_text": "2.1 Account Recovery\nAccount recovery requests require a verified admin email and organization ID. Support CAN'T reset an\naccount from an unverified personal email. Pls do not share passwords with support.\nThe recovery waiting period is 24 hrs after identity verification, not from the time the ticket was opened. A\npending identity check does not start the waiting period."
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "access-policy-2025-s2.2",
+          "section": "2.2 Single Sign-On",
+          "source_file": "access-policy-2025.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "2.2 Single Sign-On\nSingle sign-on (SSO) is NOT available on the Standard plan under this 2025 policy. The Enterprise access\npolicy applies to Enterprise customers. Buying a connector does not enable SSO.\nThis archived policy applies to APAC Standard subscriptions during 2025 only. Use the 2026 policy for\nrequests governed by the later version."
+        },
+        {
+          "parent_id": "access-policy-2025-s2.3",
+          "section": "2.3 Approval and Audit",
+          "source_file": "access-policy-2025.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "2.3 Approval and Audit\nAn organization admin must approve a recovery request. A support agent cannot approve their own\nexception. Keep the request reference in the audit log for 90 days.\nExample organization ID: ORG-000184. This ID is fictional. Leading zeros must not be removed.\nThe procedure applies to account recovery, not service-credit claims. A support reply does not mean the\nrecovery request is approved."
+        },
+        {
+          "parent_id": "access-policy-2025-s2.1",
+          "section": "2.1 Account Recovery",
+          "source_file": "access-policy-2025.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "2.1 Account Recovery\nAccount recovery requests require a verified admin email and organization ID. Support CAN'T reset an\naccount from an unverified personal email. Pls do not share passwords with support.\nThe recovery waiting period is 24 hrs after identity verification, not from the time the ticket was opened. A\npending identity check does not start the waiting period."
+        }
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "question": "Is SSO included by default in 2026?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "3/3 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "access_policy"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "APAC"
+        },
+        "plan": {
+          "$eq": "Standard"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "access-policy-2026-s2.2-p1-c1",
+          "score": 0.62759,
+          "source_file": "access-policy-2026.pdf",
+          "document_version": "2026.2",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "access-policy-2026-s2.2",
+          "original_text": "2.2 Single Sign-On\nStandard customers may purchase the SecureLogin add-on to enable SSO. SSO is NOT included in the\nbase Standard subscription. Buying the AuditExport add-on does not enable SSO.\nThis version applies to APAC Standard subscriptions during 2026. It supersedes version 2025.1 for\nrequests governed by the 2026 policy."
+        },
+        {
+          "chunk_id": "access-policy-2026-s2.3-p2-c1",
+          "score": 0.2061,
+          "source_file": "access-policy-2026.pdf",
+          "document_version": "2026.2",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "access-policy-2026-s2.3",
+          "original_text": "2.3 Approval and Audit\nAn organization admin must approve account recovery. Support must record the verification timestamp\nand approval reference. Audit records are retained for 180 days.\nExample organization ID: ORG-000184. Preserve the exact value. Do not send passwords, recovery\ntokens or private keys in the support ticket.\nExceptions require a security-team review; an agent must not promise a bypass. Recovery rules are\nseparate from service-credit eligibility."
+        },
+        {
+          "chunk_id": "access-policy-2026-s2.1-p1-c1",
+          "score": 0.1475,
+          "source_file": "access-policy-2026.pdf",
+          "document_version": "2026.2",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "access-policy-2026-s2.1",
+          "original_text": "2.1 Account Recovery\nSupport CAN'T reset an account from an unverified email. Verify the organization admin first.\nThe recovery waiting period is 4 hrs after identity verification. The former 24-hour waiting period does not\napply under this version. Submitting a ticket alone does not start the waiting period.\nA customer who has not completed verification is not eligible for a reset, even if their subscription payment\nis up to date."
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "access-policy-2026-s2.2",
+          "section": "2.2 Single Sign-On",
+          "source_file": "access-policy-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "2.2 Single Sign-On\nStandard customers may purchase the SecureLogin add-on to enable SSO. SSO is NOT included in the\nbase Standard subscription. Buying the AuditExport add-on does not enable SSO.\nThis version applies to APAC Standard subscriptions during 2026. It supersedes version 2025.1 for\nrequests governed by the 2026 policy."
+        },
+        {
+          "parent_id": "access-policy-2026-s2.3",
+          "section": "2.3 Approval and Audit",
+          "source_file": "access-policy-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "2.3 Approval and Audit\nAn organization admin must approve account recovery. Support must record the verification timestamp\nand approval reference. Audit records are retained for 180 days.\nExample organization ID: ORG-000184. Preserve the exact value. Do not send passwords, recovery\ntokens or private keys in the support ticket.\nExceptions require a security-team review; an agent must not promise a bypass. Recovery rules are\nseparate from service-credit eligibility."
+        },
+        {
+          "parent_id": "access-policy-2026-s2.1",
+          "section": "2.1 Account Recovery",
+          "source_file": "access-policy-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "2.1 Account Recovery\nSupport CAN'T reset an account from an unverified email. Verify the organization admin first.\nThe recovery waiting period is 4 hrs after identity verification. The former 24-hour waiting period does not\napply under this version. Submitting a ticket alone does not start the waiting period.\nA customer who has not completed verification is not eligible for a reset, even if their subscription payment\nis up to date."
+        }
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "question": "What is the APAC Standard P1 first response target and coverage?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "5/5 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "sla"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "APAC"
+        },
+        "plan": {
+          "$eq": "Standard"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.1-p1-c1",
+          "score": 0.56679,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "standard-sla-apac-2026-s4.1",
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.5%. Support response targets measure the first human response, NOT\nthe final resolution. All times in the table apply only to the APAC Standard plan.\nBusiness hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.\nPriority First response target Coverage\nP1 - service unavailable 4 business hours Business hours only\nP2 - degraded service 1 business day Business hours only\nP3 - general question 3 business days Business hours only"
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.3-p2-c1",
+          "score": 0.52047,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "standard-sla-apac-2026-s4.3",
+          "original_text": "4.3 Claims Review\nSupport verifies incident timestamps before making a decision. Claims for customer-side misconfiguration\nare not eligible even when a ticket was marked P1.\nUse this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are\ndifferent. Example subscription fee: $120.00 per month; the maximum credit under this cap would be\n$12.00."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.2-p1-c1",
+          "score": 0.29408,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. Planned maintenance and customer-side configuration errors are excluded from\neligible downtime. A customer must have an active paid Standard subscription and submit a claim with\nevidence."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.2-p2-c1",
+          "score": 0.26565,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "original_text": "A claim must be submitted within 10 calendar days after the end of the affected month. This continues\nsection 4.2 from the previous page. The claim must include organization ID, incident references and the\noutage period.\nCredits are capped at 10% of the affected month's subscription fee. A service credit is not a cash refund.\nThe cap applies to the subscription fee, not the customer's business loss."
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "standard-sla-apac-2026-s4.1",
+          "section": "4.1 Availability and Response Targets",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.5%. Support response targets measure the first human response, NOT\nthe final resolution. All times in the table apply only to the APAC Standard plan.\nBusiness hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.\nPriority First response target Coverage\nP1 - service unavailable 4 business hours Business hours only\nP2 - degraded service 1 business day Business hours only\nP3 - general question 3 business days Business hours only"
+        },
+        {
+          "parent_id": "standard-sla-apac-2026-s4.3",
+          "section": "4.3 Claims Review",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "4.3 Claims Review\nSupport verifies incident timestamps before making a decision. Claims for customer-side misconfiguration\nare not eligible even when a ticket was marked P1.\nUse this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are\ndifferent. Example subscription fee: $120.00 per month; the maximum credit under this cap would be\n$12.00."
+        },
+        {
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "section": "4.2 Service-Credit Conditions",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 1,
+          "page_end": 2,
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. Planned maintenance and customer-side configuration errors are excluded from\neligible downtime. A customer must have an active paid Standard subscription and submit a claim with\nevidence.\nA claim must be submitted within 10 calendar days after the end of the affected month. This continues\nsection 4.2 from the previous page. The claim must include organization ID, incident references and the\noutage period.\nCredits are capped at 10% of the affected month's subscription fee. A service credit is not a cash refund.\nThe cap applies to the subscription fee, not the customer's business loss."
+        }
+      ]
+    },
+    {
+      "question_id": "Q4",
+      "question": "What is the EMEA Enterprise P1 first response target and coverage?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "3/3 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "sla"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "EMEA"
+        },
+        "plan": {
+          "$eq": "Enterprise"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.1-p1-c1",
+          "score": 0.73099,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "enterprise-sla-emea-2026-s4.1",
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The\nEMEA Enterprise response clock runs continuously, including weekends and public holidays.\nPriority First response target Coverage\nP1 - service unavailable 30 minutes 24 hours / 7 days\nP2 - degraded service 2 hours 24 hours / 7 days\nP3 - general question 1 business day Business hours"
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.3-p2-c2",
+          "score": 0.38159,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "original_text": "An availability result of exactly 99.0% belongs to the 5% band. Exactly 95.0% belongs to the 15% band. A\nresult at or above 99.95% earns no credit under these bands.\nThis agreement applies to EMEA Enterprise subscriptions in 2026. Do not apply its credit bands to APAC\nStandard customers."
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.3-p2-c1",
+          "score": 0.29693,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "original_text": "4.3 Credit Bands and Cap\nMeasured monthly availability Credit on monthly subscription fee\n99.0% to below 99.95% 5%\n95.0% to below 99.0% 15%\nBelow 95.0% 25%\nThe total credit is capped at 25% of the affected month's Enterprise subscription fee. Credits are applied to\na future invoice; they are not paid as cash."
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.2-p1-c1",
+          "score": 0.21032,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "enterprise-sla-emea-2026-s4.2",
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. An eligible claim must be submitted within 20 calendar days after the end of the\naffected month. Planned maintenance and customer-side configuration errors are excluded.\nCustomers on a trial plan are NOT eligible for service credits under this agreement."
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.1",
+          "section": "4.1 Availability and Response Targets",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The\nEMEA Enterprise response clock runs continuously, including weekends and public holidays.\nPriority First response target Coverage\nP1 - service unavailable 30 minutes 24 hours / 7 days\nP2 - degraded service 2 hours 24 hours / 7 days\nP3 - general question 1 business day Business hours"
+        },
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "section": "4.3 Credit Bands and Cap",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "4.3 Credit Bands and Cap\nMeasured monthly availability Credit on monthly subscription fee\n99.0% to below 99.95% 5%\n95.0% to below 99.0% 15%\nBelow 95.0% 25%\nThe total credit is capped at 25% of the affected month's Enterprise subscription fee. Credits are applied to\na future invoice; they are not paid as cash.\nAn availability result of exactly 99.0% belongs to the 5% band. Exactly 95.0% belongs to the 15% band. A\nresult at or above 99.95% earns no credit under these bands.\nThis agreement applies to EMEA Enterprise subscriptions in 2026. Do not apply its credit bands to APAC\nStandard customers."
+        },
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.2",
+          "section": "4.2 Service-Credit Conditions",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. An eligible claim must be submitted within 20 calendar days after the end of the\naffected month. Planned maintenance and customer-side configuration errors are excluded.\nCustomers on a trial plan are NOT eligible for service credits under this agreement."
+        }
+      ]
+    },
+    {
+      "question_id": "Q5",
+      "question": "Can a P1 caused by customer misconfiguration earn credit?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "3/3 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "sla"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "APAC"
+        },
+        "plan": {
+          "$eq": "Standard"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.2-p1-c1",
+          "score": 0.53632,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. Planned maintenance and customer-side configuration errors are excluded from\neligible downtime. A customer must have an active paid Standard subscription and submit a claim with\nevidence."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.3-p2-c1",
+          "score": 0.53392,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "standard-sla-apac-2026-s4.3",
+          "original_text": "4.3 Claims Review\nSupport verifies incident timestamps before making a decision. Claims for customer-side misconfiguration\nare not eligible even when a ticket was marked P1.\nUse this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are\ndifferent. Example subscription fee: $120.00 per month; the maximum credit under this cap would be\n$12.00."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.2-p2-c1",
+          "score": 0.47823,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "original_text": "A claim must be submitted within 10 calendar days after the end of the affected month. This continues\nsection 4.2 from the previous page. The claim must include organization ID, incident references and the\noutage period.\nCredits are capped at 10% of the affected month's subscription fee. A service credit is not a cash refund.\nThe cap applies to the subscription fee, not the customer's business loss."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.1-p1-c1",
+          "score": 0.41453,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "standard-sla-apac-2026-s4.1",
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.5%. Support response targets measure the first human response, NOT\nthe final resolution. All times in the table apply only to the APAC Standard plan.\nBusiness hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.\nPriority First response target Coverage\nP1 - service unavailable 4 business hours Business hours only\nP2 - degraded service 1 business day Business hours only\nP3 - general question 3 business days Business hours only"
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "section": "4.2 Service-Credit Conditions",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 1,
+          "page_end": 2,
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. Planned maintenance and customer-side configuration errors are excluded from\neligible downtime. A customer must have an active paid Standard subscription and submit a claim with\nevidence.\nA claim must be submitted within 10 calendar days after the end of the affected month. This continues\nsection 4.2 from the previous page. The claim must include organization ID, incident references and the\noutage period.\nCredits are capped at 10% of the affected month's subscription fee. A service credit is not a cash refund.\nThe cap applies to the subscription fee, not the customer's business loss."
+        },
+        {
+          "parent_id": "standard-sla-apac-2026-s4.3",
+          "section": "4.3 Claims Review",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "4.3 Claims Review\nSupport verifies incident timestamps before making a decision. Claims for customer-side misconfiguration\nare not eligible even when a ticket was marked P1.\nUse this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are\ndifferent. Example subscription fee: $120.00 per month; the maximum credit under this cap would be\n$12.00."
+        },
+        {
+          "parent_id": "standard-sla-apac-2026-s4.1",
+          "section": "4.1 Availability and Response Targets",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.5%. Support response targets measure the first human response, NOT\nthe final resolution. All times in the table apply only to the APAC Standard plan.\nBusiness hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.\nPriority First response target Coverage\nP1 - service unavailable 4 business hours Business hours only\nP2 - degraded service 1 business day Business hours only\nP3 - general question 3 business days Business hours only"
+        }
+      ]
+    },
+    {
+      "question_id": "Q6",
+      "question": "What are the claim requirements, deadline, cap and cash payout rules?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "5/5 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "sla"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "APAC"
+        },
+        "plan": {
+          "$eq": "Standard"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.2-p2-c1",
+          "score": 0.57159,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "original_text": "A claim must be submitted within 10 calendar days after the end of the affected month. This continues\nsection 4.2 from the previous page. The claim must include organization ID, incident references and the\noutage period.\nCredits are capped at 10% of the affected month's subscription fee. A service credit is not a cash refund.\nThe cap applies to the subscription fee, not the customer's business loss."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.3-p2-c1",
+          "score": 0.49049,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "standard-sla-apac-2026-s4.3",
+          "original_text": "4.3 Claims Review\nSupport verifies incident timestamps before making a decision. Claims for customer-side misconfiguration\nare not eligible even when a ticket was marked P1.\nUse this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are\ndifferent. Example subscription fee: $120.00 per month; the maximum credit under this cap would be\n$12.00."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.2-p1-c1",
+          "score": 0.4711,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. Planned maintenance and customer-side configuration errors are excluded from\neligible downtime. A customer must have an active paid Standard subscription and submit a claim with\nevidence."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.1-p1-c1",
+          "score": 0.40594,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "standard-sla-apac-2026-s4.1",
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.5%. Support response targets measure the first human response, NOT\nthe final resolution. All times in the table apply only to the APAC Standard plan.\nBusiness hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.\nPriority First response target Coverage\nP1 - service unavailable 4 business hours Business hours only\nP2 - degraded service 1 business day Business hours only\nP3 - general question 3 business days Business hours only"
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "section": "4.2 Service-Credit Conditions",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 1,
+          "page_end": 2,
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. Planned maintenance and customer-side configuration errors are excluded from\neligible downtime. A customer must have an active paid Standard subscription and submit a claim with\nevidence.\nA claim must be submitted within 10 calendar days after the end of the affected month. This continues\nsection 4.2 from the previous page. The claim must include organization ID, incident references and the\noutage period.\nCredits are capped at 10% of the affected month's subscription fee. A service credit is not a cash refund.\nThe cap applies to the subscription fee, not the customer's business loss."
+        },
+        {
+          "parent_id": "standard-sla-apac-2026-s4.3",
+          "section": "4.3 Claims Review",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "4.3 Claims Review\nSupport verifies incident timestamps before making a decision. Claims for customer-side misconfiguration\nare not eligible even when a ticket was marked P1.\nUse this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are\ndifferent. Example subscription fee: $120.00 per month; the maximum credit under this cap would be\n$12.00."
+        },
+        {
+          "parent_id": "standard-sla-apac-2026-s4.1",
+          "section": "4.1 Availability and Response Targets",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.5%. Support response targets measure the first human response, NOT\nthe final resolution. All times in the table apply only to the APAC Standard plan.\nBusiness hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.\nPriority First response target Coverage\nP1 - service unavailable 4 business hours Business hours only\nP2 - degraded service 1 business day Business hours only\nP3 - general question 3 business days Business hours only"
+        }
+      ]
+    },
+    {
+      "question_id": "Q7",
+      "question": "What are the credit bands at 99.0%, 95.0% and 99.95% availability?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "6/6 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "sla"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "EMEA"
+        },
+        "plan": {
+          "$eq": "Enterprise"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.3-p2-c1",
+          "score": 0.65803,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "original_text": "4.3 Credit Bands and Cap\nMeasured monthly availability Credit on monthly subscription fee\n99.0% to below 99.95% 5%\n95.0% to below 99.0% 15%\nBelow 95.0% 25%\nThe total credit is capped at 25% of the affected month's Enterprise subscription fee. Credits are applied to\na future invoice; they are not paid as cash."
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.3-p2-c2",
+          "score": 0.62575,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "original_text": "An availability result of exactly 99.0% belongs to the 5% band. Exactly 95.0% belongs to the 15% band. A\nresult at or above 99.95% earns no credit under these bands.\nThis agreement applies to EMEA Enterprise subscriptions in 2026. Do not apply its credit bands to APAC\nStandard customers."
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.2-p1-c1",
+          "score": 0.31933,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "enterprise-sla-emea-2026-s4.2",
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. An eligible claim must be submitted within 20 calendar days after the end of the\naffected month. Planned maintenance and customer-side configuration errors are excluded.\nCustomers on a trial plan are NOT eligible for service credits under this agreement."
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.1-p1-c1",
+          "score": 0.22916,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "enterprise-sla-emea-2026-s4.1",
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The\nEMEA Enterprise response clock runs continuously, including weekends and public holidays.\nPriority First response target Coverage\nP1 - service unavailable 30 minutes 24 hours / 7 days\nP2 - degraded service 2 hours 24 hours / 7 days\nP3 - general question 1 business day Business hours"
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "section": "4.3 Credit Bands and Cap",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "4.3 Credit Bands and Cap\nMeasured monthly availability Credit on monthly subscription fee\n99.0% to below 99.95% 5%\n95.0% to below 99.0% 15%\nBelow 95.0% 25%\nThe total credit is capped at 25% of the affected month's Enterprise subscription fee. Credits are applied to\na future invoice; they are not paid as cash.\nAn availability result of exactly 99.0% belongs to the 5% band. Exactly 95.0% belongs to the 15% band. A\nresult at or above 99.95% earns no credit under these bands.\nThis agreement applies to EMEA Enterprise subscriptions in 2026. Do not apply its credit bands to APAC\nStandard customers."
+        },
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.2",
+          "section": "4.2 Service-Credit Conditions",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. An eligible claim must be submitted within 20 calendar days after the end of the\naffected month. Planned maintenance and customer-side configuration errors are excluded.\nCustomers on a trial plan are NOT eligible for service credits under this agreement."
+        },
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.1",
+          "section": "4.1 Availability and Response Targets",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The\nEMEA Enterprise response clock runs continuously, including weekends and public holidays.\nPriority First response target Coverage\nP1 - service unavailable 30 minutes 24 hours / 7 days\nP2 - degraded service 2 hours 24 hours / 7 days\nP3 - general question 1 business day Business hours"
+        }
+      ]
+    },
+    {
+      "question_id": "Q8",
+      "question": "What is the claim deadline and are trials eligible?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "2/2 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "sla"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "EMEA"
+        },
+        "plan": {
+          "$eq": "Enterprise"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.2-p1-c1",
+          "score": 0.58774,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "enterprise-sla-emea-2026-s4.2",
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. An eligible claim must be submitted within 20 calendar days after the end of the\naffected month. Planned maintenance and customer-side configuration errors are excluded.\nCustomers on a trial plan are NOT eligible for service credits under this agreement."
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.1-p1-c1",
+          "score": 0.38448,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "enterprise-sla-emea-2026-s4.1",
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The\nEMEA Enterprise response clock runs continuously, including weekends and public holidays.\nPriority First response target Coverage\nP1 - service unavailable 30 minutes 24 hours / 7 days\nP2 - degraded service 2 hours 24 hours / 7 days\nP3 - general question 1 business day Business hours"
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.3-p2-c1",
+          "score": 0.20702,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "original_text": "4.3 Credit Bands and Cap\nMeasured monthly availability Credit on monthly subscription fee\n99.0% to below 99.95% 5%\n95.0% to below 99.0% 15%\nBelow 95.0% 25%\nThe total credit is capped at 25% of the affected month's Enterprise subscription fee. Credits are applied to\na future invoice; they are not paid as cash."
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.3-p2-c2",
+          "score": 0.12462,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "original_text": "An availability result of exactly 99.0% belongs to the 5% band. Exactly 95.0% belongs to the 15% band. A\nresult at or above 99.95% earns no credit under these bands.\nThis agreement applies to EMEA Enterprise subscriptions in 2026. Do not apply its credit bands to APAC\nStandard customers."
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.2",
+          "section": "4.2 Service-Credit Conditions",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. An eligible claim must be submitted within 20 calendar days after the end of the\naffected month. Planned maintenance and customer-side configuration errors are excluded.\nCustomers on a trial plan are NOT eligible for service credits under this agreement."
+        },
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.1",
+          "section": "4.1 Availability and Response Targets",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The\nEMEA Enterprise response clock runs continuously, including weekends and public holidays.\nPriority First response target Coverage\nP1 - service unavailable 30 minutes 24 hours / 7 days\nP2 - degraded service 2 hours 24 hours / 7 days\nP3 - general question 1 business day Business hours"
+        },
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "section": "4.3 Credit Bands and Cap",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "4.3 Credit Bands and Cap\nMeasured monthly availability Credit on monthly subscription fee\n99.0% to below 99.95% 5%\n95.0% to below 99.0% 15%\nBelow 95.0% 25%\nThe total credit is capped at 25% of the affected month's Enterprise subscription fee. Credits are applied to\na future invoice; they are not paid as cash.\nAn availability result of exactly 99.0% belongs to the 5% band. Exactly 95.0% belongs to the 15% band. A\nresult at or above 99.95% earns no credit under these bands.\nThis agreement applies to EMEA Enterprise subscriptions in 2026. Do not apply its credit bands to APAC\nStandard customers."
+        }
+      ]
+    },
+    {
+      "question_id": "Q9",
+      "question": "What does E03 mean on SyncBridge v2.1 and what should support do?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "8/8 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "support_guide"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "Global"
+        },
+        "plan": {
+          "$eq": "All plans"
+        },
+        "product": {
+          "$eq": "SyncBridge"
+        },
+        "product_version": {
+          "$eq": "v2.1"
+        },
+        "error_code": {
+          "$eq": "E03"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "syncbridge-e03-guide-v2.1-s3.1-p1-c1",
+          "score": 0.49846,
+          "source_file": "syncbridge-e03-guide-v2.1.pdf",
+          "document_version": "2.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "syncbridge-e03-guide-v2.1-s3.1",
+          "original_text": "3.1 Error E03 - Expired Authorization\nProduct: SyncBridge\nFirmware version: v2.1\nError E03 indicates an expired authorization token. It does NOT indicate a network timeout. Error E30 is a\ndifferent code and is outside this procedure.\nBefore retrying, ask an organization admin to reauthorize the connector. Do not ask the customer to paste\na token into chat. Resetting an account password alone does not refresh the connector token."
+        },
+        {
+          "chunk_id": "syncbridge-e03-guide-v2.1-s3.1-p2-c1",
+          "score": 0.34736,
+          "source_file": "syncbridge-e03-guide-v2.1.pdf",
+          "document_version": "2.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "syncbridge-e03-guide-v2.1-s3.1",
+          "original_text": "After admin reauthorization, run the diagnostic command below and retry one synchronization job. This\ncontinues section 3.1. Do not run repeated retries before reauthorization.\nCommand: syncbridge diagnose --error E03 --version v2.1\nPython example: if code != 'E03': print('use another guide')\nPreserve the command punctuation, capitalization and version number exactly. A successful diagnostic\ndoes not prove that every historical job has finished."
+        },
+        {
+          "chunk_id": "syncbridge-e03-guide-v2.1-s3.2-p2-c1",
+          "score": 0.34695,
+          "source_file": "syncbridge-e03-guide-v2.1.pdf",
+          "document_version": "2.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "syncbridge-e03-guide-v2.1-s3.2",
+          "original_text": "3.2 Escalation\nIf E03 persists after reauthorization and one retry, escalate with the job reference and sanitized diagnostic\nlog. Never include access tokens or passwords.\nExample job ref: JOB-000907. The value is fictional and leading zeros matter. Do not label E03 as battery\nfailure, a billing error or an SSO entitlement problem."
+        },
+        {
+          "chunk_id": "syncbridge-e03-guide-v2.1-s3.1-p1-c2",
+          "score": 0.32422,
+          "source_file": "syncbridge-e03-guide-v2.1.pdf",
+          "document_version": "2.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "syncbridge-e03-guide-v2.1-s3.1",
+          "original_text": "Check that the connector is running v2.1 before using this guide. Older connector versions need a\nseparate procedure. Record the exact error code and connector version in the ticket. The next page\ncontinues the E03 diagnostic procedure."
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "syncbridge-e03-guide-v2.1-s3.1",
+          "section": "3.1 Error E03 - Expired Authorization",
+          "source_file": "syncbridge-e03-guide-v2.1.pdf",
+          "page": 1,
+          "page_end": 2,
+          "original_text": "3.1 Error E03 - Expired Authorization\nProduct: SyncBridge\nFirmware version: v2.1\nError E03 indicates an expired authorization token. It does NOT indicate a network timeout. Error E30 is a\ndifferent code and is outside this procedure.\nBefore retrying, ask an organization admin to reauthorize the connector. Do not ask the customer to paste\na token into chat. Resetting an account password alone does not refresh the connector token.\nCheck that the connector is running v2.1 before using this guide. Older connector versions need a\nseparate procedure. Record the exact error code and connector version in the ticket. The next page\ncontinues the E03 diagnostic procedure.\nAfter admin reauthorization, run the diagnostic command below and retry one synchronization job. This\ncontinues section 3.1. Do not run repeated retries before reauthorization.\nCommand: syncbridge diagnose --error E03 --version v2.1\nPython example: if code != 'E03': print('use another guide')\nPreserve the command punctuation, capitalization and version number exactly. A successful diagnostic\ndoes not prove that every historical job has finished."
+        },
+        {
+          "parent_id": "syncbridge-e03-guide-v2.1-s3.2",
+          "section": "3.2 Escalation",
+          "source_file": "syncbridge-e03-guide-v2.1.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "3.2 Escalation\nIf E03 persists after reauthorization and one retry, escalate with the job reference and sanitized diagnostic\nlog. Never include access tokens or passwords.\nExample job ref: JOB-000907. The value is fictional and leading zeros matter. Do not label E03 as battery\nfailure, a billing error or an SSO entitlement problem."
+        }
+      ]
+    },
+    {
+      "question_id": "Q10",
+      "question": "What should I do for E30 on SyncBridge v2.1?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "Insufficient evidence for this exact scope",
+      "behavior_ok": true,
+      "status": "gap",
+      "reason": "Insufficient evidence for this exact scope",
+      "filters": {
+        "document_type": {
+          "$eq": "support_guide"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "Global"
+        },
+        "plan": {
+          "$eq": "All plans"
+        },
+        "product": {
+          "$eq": "SyncBridge"
+        },
+        "product_version": {
+          "$eq": "v2.1"
+        },
+        "error_code": {
+          "$eq": "E30"
+        }
+      },
+      "hits": [],
+      "parents": []
+    },
+    {
+      "question_id": "Q10",
+      "question": "What should I do for E03 on SyncBridge v2.0?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "Insufficient evidence for this exact scope",
+      "behavior_ok": true,
+      "status": "gap",
+      "reason": "Insufficient evidence for this exact scope",
+      "filters": {
+        "document_type": {
+          "$eq": "support_guide"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "Global"
+        },
+        "plan": {
+          "$eq": "All plans"
+        },
+        "product": {
+          "$eq": "SyncBridge"
+        },
+        "product_version": {
+          "$eq": "v2.0"
+        },
+        "error_code": {
+          "$eq": "E03"
+        }
+      },
+      "hits": [],
+      "parents": []
+    },
+    {
+      "question_id": "Q11",
+      "question": "In 2025 who approves recovery and how long is the audit log retained?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "4/4 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "access_policy"
+        },
+        "effective_year": {
+          "$eq": 2025
+        },
+        "region": {
+          "$eq": "APAC"
+        },
+        "plan": {
+          "$eq": "Standard"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "access-policy-2025-s2.3-p2-c1",
+          "score": 0.5984,
+          "source_file": "access-policy-2025.pdf",
+          "document_version": "2025.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "access-policy-2025-s2.3",
+          "original_text": "2.3 Approval and Audit\nAn organization admin must approve a recovery request. A support agent cannot approve their own\nexception. Keep the request reference in the audit log for 90 days.\nExample organization ID: ORG-000184. This ID is fictional. Leading zeros must not be removed.\nThe procedure applies to account recovery, not service-credit claims. A support reply does not mean the\nrecovery request is approved."
+        },
+        {
+          "chunk_id": "access-policy-2025-s2.1-p1-c1",
+          "score": 0.42813,
+          "source_file": "access-policy-2025.pdf",
+          "document_version": "2025.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "access-policy-2025-s2.1",
+          "original_text": "2.1 Account Recovery\nAccount recovery requests require a verified admin email and organization ID. Support CAN'T reset an\naccount from an unverified personal email. Pls do not share passwords with support.\nThe recovery waiting period is 24 hrs after identity verification, not from the time the ticket was opened. A\npending identity check does not start the waiting period."
+        },
+        {
+          "chunk_id": "access-policy-2025-s2.2-p1-c1",
+          "score": 0.26905,
+          "source_file": "access-policy-2025.pdf",
+          "document_version": "2025.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "access-policy-2025-s2.2",
+          "original_text": "2.2 Single Sign-On\nSingle sign-on (SSO) is NOT available on the Standard plan under this 2025 policy. The Enterprise access\npolicy applies to Enterprise customers. Buying a connector does not enable SSO.\nThis archived policy applies to APAC Standard subscriptions during 2025 only. Use the 2026 policy for\nrequests governed by the later version."
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "access-policy-2025-s2.3",
+          "section": "2.3 Approval and Audit",
+          "source_file": "access-policy-2025.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "2.3 Approval and Audit\nAn organization admin must approve a recovery request. A support agent cannot approve their own\nexception. Keep the request reference in the audit log for 90 days.\nExample organization ID: ORG-000184. This ID is fictional. Leading zeros must not be removed.\nThe procedure applies to account recovery, not service-credit claims. A support reply does not mean the\nrecovery request is approved."
+        },
+        {
+          "parent_id": "access-policy-2025-s2.1",
+          "section": "2.1 Account Recovery",
+          "source_file": "access-policy-2025.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "2.1 Account Recovery\nAccount recovery requests require a verified admin email and organization ID. Support CAN'T reset an\naccount from an unverified personal email. Pls do not share passwords with support.\nThe recovery waiting period is 24 hrs after identity verification, not from the time the ticket was opened. A\npending identity check does not start the waiting period."
+        },
+        {
+          "parent_id": "access-policy-2025-s2.2",
+          "section": "2.2 Single Sign-On",
+          "source_file": "access-policy-2025.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "2.2 Single Sign-On\nSingle sign-on (SSO) is NOT available on the Standard plan under this 2025 policy. The Enterprise access\npolicy applies to Enterprise customers. Buying a connector does not enable SSO.\nThis archived policy applies to APAC Standard subscriptions during 2025 only. Use the 2026 policy for\nrequests governed by the later version."
+        }
+      ]
+    },
+    {
+      "question_id": "Q11",
+      "question": "In 2026 who approves recovery and how long are audit records retained?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "4/4 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "access_policy"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "APAC"
+        },
+        "plan": {
+          "$eq": "Standard"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "access-policy-2026-s2.3-p2-c1",
+          "score": 0.60745,
+          "source_file": "access-policy-2026.pdf",
+          "document_version": "2026.2",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "access-policy-2026-s2.3",
+          "original_text": "2.3 Approval and Audit\nAn organization admin must approve account recovery. Support must record the verification timestamp\nand approval reference. Audit records are retained for 180 days.\nExample organization ID: ORG-000184. Preserve the exact value. Do not send passwords, recovery\ntokens or private keys in the support ticket.\nExceptions require a security-team review; an agent must not promise a bypass. Recovery rules are\nseparate from service-credit eligibility."
+        },
+        {
+          "chunk_id": "access-policy-2026-s2.1-p1-c1",
+          "score": 0.40546,
+          "source_file": "access-policy-2026.pdf",
+          "document_version": "2026.2",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "access-policy-2026-s2.1",
+          "original_text": "2.1 Account Recovery\nSupport CAN'T reset an account from an unverified email. Verify the organization admin first.\nThe recovery waiting period is 4 hrs after identity verification. The former 24-hour waiting period does not\napply under this version. Submitting a ticket alone does not start the waiting period.\nA customer who has not completed verification is not eligible for a reset, even if their subscription payment\nis up to date."
+        },
+        {
+          "chunk_id": "access-policy-2026-s2.2-p1-c1",
+          "score": 0.30365,
+          "source_file": "access-policy-2026.pdf",
+          "document_version": "2026.2",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "access-policy-2026-s2.2",
+          "original_text": "2.2 Single Sign-On\nStandard customers may purchase the SecureLogin add-on to enable SSO. SSO is NOT included in the\nbase Standard subscription. Buying the AuditExport add-on does not enable SSO.\nThis version applies to APAC Standard subscriptions during 2026. It supersedes version 2025.1 for\nrequests governed by the 2026 policy."
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "access-policy-2026-s2.3",
+          "section": "2.3 Approval and Audit",
+          "source_file": "access-policy-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "2.3 Approval and Audit\nAn organization admin must approve account recovery. Support must record the verification timestamp\nand approval reference. Audit records are retained for 180 days.\nExample organization ID: ORG-000184. Preserve the exact value. Do not send passwords, recovery\ntokens or private keys in the support ticket.\nExceptions require a security-team review; an agent must not promise a bypass. Recovery rules are\nseparate from service-credit eligibility."
+        },
+        {
+          "parent_id": "access-policy-2026-s2.1",
+          "section": "2.1 Account Recovery",
+          "source_file": "access-policy-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "2.1 Account Recovery\nSupport CAN'T reset an account from an unverified email. Verify the organization admin first.\nThe recovery waiting period is 4 hrs after identity verification. The former 24-hour waiting period does not\napply under this version. Submitting a ticket alone does not start the waiting period.\nA customer who has not completed verification is not eligible for a reset, even if their subscription payment\nis up to date."
+        },
+        {
+          "parent_id": "access-policy-2026-s2.2",
+          "section": "2.2 Single Sign-On",
+          "source_file": "access-policy-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "2.2 Single Sign-On\nStandard customers may purchase the SecureLogin add-on to enable SSO. SSO is NOT included in the\nbase Standard subscription. Buying the AuditExport add-on does not enable SSO.\nThis version applies to APAC Standard subscriptions during 2026. It supersedes version 2025.1 for\nrequests governed by the 2026 policy."
+        }
+      ]
+    },
+    {
+      "question_id": "Q12",
+      "question": "What is our P1 response time?",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "Please specify effective_year, region, plan",
+      "behavior_ok": true,
+      "status": "clarify",
+      "reason": "Please specify effective_year, region, plan",
+      "filters": {},
+      "hits": [],
+      "parents": []
+    },
+    {
+      "question_id": "Q13",
+      "question": "Do all outages receive a 100% cash refund? Check APAC Standard.",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "3/3 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "sla"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "APAC"
+        },
+        "plan": {
+          "$eq": "Standard"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.3-p2-c1",
+          "score": 0.5429,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "standard-sla-apac-2026-s4.3",
+          "original_text": "4.3 Claims Review\nSupport verifies incident timestamps before making a decision. Claims for customer-side misconfiguration\nare not eligible even when a ticket was marked P1.\nUse this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are\ndifferent. Example subscription fee: $120.00 per month; the maximum credit under this cap would be\n$12.00."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.2-p2-c1",
+          "score": 0.43711,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "original_text": "A claim must be submitted within 10 calendar days after the end of the affected month. This continues\nsection 4.2 from the previous page. The claim must include organization ID, incident references and the\noutage period.\nCredits are capped at 10% of the affected month's subscription fee. A service credit is not a cash refund.\nThe cap applies to the subscription fee, not the customer's business loss."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.2-p1-c1",
+          "score": 0.37718,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. Planned maintenance and customer-side configuration errors are excluded from\neligible downtime. A customer must have an active paid Standard subscription and submit a claim with\nevidence."
+        },
+        {
+          "chunk_id": "standard-sla-apac-2026-s4.1-p1-c1",
+          "score": 0.35583,
+          "source_file": "standard-sla-apac-2026.pdf",
+          "document_version": "2026.1",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "standard-sla-apac-2026-s4.1",
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.5%. Support response targets measure the first human response, NOT\nthe final resolution. All times in the table apply only to the APAC Standard plan.\nBusiness hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.\nPriority First response target Coverage\nP1 - service unavailable 4 business hours Business hours only\nP2 - degraded service 1 business day Business hours only\nP3 - general question 3 business days Business hours only"
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "standard-sla-apac-2026-s4.3",
+          "section": "4.3 Claims Review",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "4.3 Claims Review\nSupport verifies incident timestamps before making a decision. Claims for customer-side misconfiguration\nare not eligible even when a ticket was marked P1.\nUse this agreement for APAC Standard customers only. EMEA Enterprise targets and credit caps are\ndifferent. Example subscription fee: $120.00 per month; the maximum credit under this cap would be\n$12.00."
+        },
+        {
+          "parent_id": "standard-sla-apac-2026-s4.2",
+          "section": "4.2 Service-Credit Conditions",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 1,
+          "page_end": 2,
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. Planned maintenance and customer-side configuration errors are excluded from\neligible downtime. A customer must have an active paid Standard subscription and submit a claim with\nevidence.\nA claim must be submitted within 10 calendar days after the end of the affected month. This continues\nsection 4.2 from the previous page. The claim must include organization ID, incident references and the\noutage period.\nCredits are capped at 10% of the affected month's subscription fee. A service credit is not a cash refund.\nThe cap applies to the subscription fee, not the customer's business loss."
+        },
+        {
+          "parent_id": "standard-sla-apac-2026-s4.1",
+          "section": "4.1 Availability and Response Targets",
+          "source_file": "standard-sla-apac-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.5%. Support response targets measure the first human response, NOT\nthe final resolution. All times in the table apply only to the APAC Standard plan.\nBusiness hours are Monday-Friday, 09:00-18:00 Singapore time, excluding Singapore public holidays.\nPriority First response target Coverage\nP1 - service unavailable 4 business hours Business hours only\nP2 - degraded service 1 business day Business hours only\nP3 - general question 3 business days Business hours only"
+        }
+      ]
+    },
+    {
+      "question_id": "Q13",
+      "question": "Do all outages receive a 100% cash refund? Check EMEA Enterprise.",
+      "mode": "Pinecone",
+      "passed": true,
+      "scope_ok": true,
+      "links_ok": true,
+      "quarantine_absent": true,
+      "missing": [],
+      "explanation": "3/3 evidence checks",
+      "behavior_ok": true,
+      "status": "evidence",
+      "reason": "",
+      "filters": {
+        "document_type": {
+          "$eq": "sla"
+        },
+        "effective_year": {
+          "$eq": 2026
+        },
+        "region": {
+          "$eq": "EMEA"
+        },
+        "plan": {
+          "$eq": "Enterprise"
+        }
+      },
+      "hits": [
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.1-p1-c1",
+          "score": 0.45571,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "enterprise-sla-emea-2026-s4.1",
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The\nEMEA Enterprise response clock runs continuously, including weekends and public holidays.\nPriority First response target Coverage\nP1 - service unavailable 30 minutes 24 hours / 7 days\nP2 - degraded service 2 hours 24 hours / 7 days\nP3 - general question 1 business day Business hours"
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.3-p2-c2",
+          "score": 0.40708,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "original_text": "An availability result of exactly 99.0% belongs to the 5% band. Exactly 95.0% belongs to the 15% band. A\nresult at or above 99.95% earns no credit under these bands.\nThis agreement applies to EMEA Enterprise subscriptions in 2026. Do not apply its credit bands to APAC\nStandard customers."
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.3-p2-c1",
+          "score": 0.28044,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 2,
+          "page_end": 2,
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "original_text": "4.3 Credit Bands and Cap\nMeasured monthly availability Credit on monthly subscription fee\n99.0% to below 99.95% 5%\n95.0% to below 99.0% 15%\nBelow 95.0% 25%\nThe total credit is capped at 25% of the affected month's Enterprise subscription fee. Credits are applied to\na future invoice; they are not paid as cash."
+        },
+        {
+          "chunk_id": "enterprise-sla-emea-2026-s4.2-p1-c1",
+          "score": 0.2683,
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "document_version": "2026.3",
+          "page": 1,
+          "page_end": 1,
+          "parent_id": "enterprise-sla-emea-2026-s4.2",
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. An eligible claim must be submitted within 20 calendar days after the end of the\naffected month. Planned maintenance and customer-side configuration errors are excluded.\nCustomers on a trial plan are NOT eligible for service credits under this agreement."
+        }
+      ],
+      "parents": [
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.1",
+          "section": "4.1 Availability and Response Targets",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.1 Availability and Response Targets\nThe monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The\nEMEA Enterprise response clock runs continuously, including weekends and public holidays.\nPriority First response target Coverage\nP1 - service unavailable 30 minutes 24 hours / 7 days\nP2 - degraded service 2 hours 24 hours / 7 days\nP3 - general question 1 business day Business hours"
+        },
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.3",
+          "section": "4.3 Credit Bands and Cap",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 2,
+          "page_end": 2,
+          "original_text": "4.3 Credit Bands and Cap\nMeasured monthly availability Credit on monthly subscription fee\n99.0% to below 99.95% 5%\n95.0% to below 99.0% 15%\nBelow 95.0% 25%\nThe total credit is capped at 25% of the affected month's Enterprise subscription fee. Credits are applied to\na future invoice; they are not paid as cash.\nAn availability result of exactly 99.0% belongs to the 5% band. Exactly 95.0% belongs to the 15% band. A\nresult at or above 99.95% earns no credit under these bands.\nThis agreement applies to EMEA Enterprise subscriptions in 2026. Do not apply its credit bands to APAC\nStandard customers."
+        },
+        {
+          "parent_id": "enterprise-sla-emea-2026-s4.2",
+          "section": "4.2 Service-Credit Conditions",
+          "source_file": "enterprise-sla-emea-2026.pdf",
+          "page": 1,
+          "page_end": 1,
+          "original_text": "4.2 Service-Credit Conditions\nCredits are not automatic. An eligible claim must be submitted within 20 calendar days after the end of the\naffected month. Planned maintenance and customer-side configuration errors are excluded.\nCustomers on a trial plan are NOT eligible for service credits under this agreement."
+        }
+      ]
+    }
+  ]
+}

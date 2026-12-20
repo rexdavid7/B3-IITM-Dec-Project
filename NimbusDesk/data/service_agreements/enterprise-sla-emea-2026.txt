@@ -1,0 +1,42 @@
+Enterprise Service Level Agreement
+
+Version 2026.3 | Effective year 2026
+
+Region: EMEA
+
+Plan: Enterprise
+
+Document type: sla
+
+4.1 Availability and Response Targets
+
+The monthly availability target is 99.95%. First-response targets are NOT resolution guarantees. The EMEA Enterprise response clock runs continuously, including weekends and public holidays.
+
+Priority | First response target | Coverage
+P1 - service unavailable | 30 minutes | 24 hours / 7 days
+P2 - degraded service | 2 hours | 24 hours / 7 days
+P3 - general question | 1 business day | Business hours
+
+4.2 Service-Credit Conditions
+
+Credits are not automatic. An eligible claim must be submitted within 20 calendar days after the end of the affected month. Planned maintenance and customer-side configuration errors are excluded.
+Customers on a trial plan are NOT eligible for service credits under this agreement.Enterprise Service Level Agreement
+
+Version 2026.3 | Effective year 2026
+
+Region: EMEA
+
+Plan: Enterprise
+
+Document type: sla
+
+4.3 Credit Bands and Cap
+
+Measured monthly availability | Credit on monthly subscription fee
+99.0% to below 99.95% | 5%
+95.0% to below 99.0% | 15%
+Below 95.0% | 25%
+
+The total credit is capped at 25% of the affected month's Enterprise subscription fee. Credits are applied to a future invoice; they are not paid as cash.
+An availability result of exactly 99.0% belongs to the 5% band. Exactly 95.0% belongs to the 15% band. A result at or above 99.95% earns no credit under these bands.
+This agreement applies to EMEA Enterprise subscriptions in 2026. Do not apply its credit bands to APAC Standard customers.
